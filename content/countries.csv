@@ -1,0 +1,209 @@
+country,iso2,iso3,tld,currency,income,population,density,area,gdp,unemployment,median_age,language,website,internet_percent,renewable_percent,co2_emissions,calling_code,driving_side,continent,un_member,religion
+Afghanistan,AF,AFG,.af,Afghani,Low Income,39232003,60.2,652230,14174,11.18,19.9,Pashto,https://alemarahenglish.af,13.5,18.42,9809.23,93,right,Asia,TRUE,Islam
+Albania,AL,ALB,.al,Albanian Lek,Upper Middle Income,3101621,107.9,28748,18916,13.75,35.8,Albanian,https://www.kryeministria.al/en,71.85,38.62,5716.85,355,right,Europe,TRUE,Islam
+Algeria,DZ,DZA,.dz,Algerian Dinar,Upper Middle Income,44758398,18.8,2381740,191912,13.57,28.9,Arabic,https://www.el-mouradia.dz/ar/home,49.04,0.06,145400.22,213,right,Africa,TRUE,Islam
+American Samoa,AS,ASM,.as,United States Dollar,Upper Middle Income,44620,199.2,224,709,9.2,29.4,English,https://www.americansamoa.gov,-1.0,0.89,361.0,1,right,Oceania,FALSE,Christianity
+Andorra,AD,AND,.ad,Euro,High Income,85468,182.6,468,3376,3.7,48.1,Catalan,https://www.govern.ad,91.57,19.75,462.04,376,right,Europe,TRUE,Christianity
+Angola,AO,AGO,.ao,Kwanza,Lower Middle Income,35981281,28.9,1246700,113304,7.36,16.2,Portuguese,https://www.governo.gov.ao,14.34,49.57,34763.16,244,right,Africa,TRUE,Christianity
+Antigua and Barbuda,AG,ATG,.ag,Eastern Caribbean Dollar,High Income,101489,229.1,443,1770,8.42,33.6,English,http://www.ab.gov.ag,76.0,0.0,531.72,1,left,North America,TRUE,Christianity
+Argentina,AR,ARG,.ar,Argentine Convertible Peso,Upper Middle Income,46621847,16.8,2780400,631133,9.22,33,Spanish,https://www.argentina.gob.ar,74.29,10.04,204024.55,54,right,South America,TRUE,Christianity
+Armenia,AM,ARM,.am,Armenian Dram,Upper Middle Income,2989091,100.5,29743,19513,17.7,38.3,Armenian,http://www.gov.am/en,64.74,15.79,5529.84,374,right,Asia,TRUE,Christianity
+Aruba,AW,ABW,.aw,Aruban Florin,High Income,123702,687.2,180,3544,8.9,40.7,Dutch,http://www.aruba.com,97.17,6.73,872.75,297,right,North America,FALSE,Christianity
+Australia,AU,AUS,.au,Australian Dollar,High Income,26461166,3.4,7741220,1776577,5.16,37.9,English,https://www.australia.gov.au,86.55,9.18,361261.84,61,left,Oceania,TRUE,Christianity
+Austria,AT,AUT,.at,Euro,High Income,8940860,106.6,83871,470302,4.85,44.8,German,https://www.oesterreich.gv.at/en,87.48,34.39,58712.34,43,right,Europe,TRUE,Christianity
+Azerbaijan,AZ,AZE,.az,Azerbaijani Manat,Upper Middle Income,10420515,120.3,86600,78721,4.9,33.8,Azerbaijani,http://mfa.gov.az/en,79.8,2.31,37487.74,994,right,Asia,TRUE,Islam
+"Bahamas, The",BS,BHS,.bs,Bahamian Dollar,High Income,358508,25.8,13880,12897,12.7,30.2,English,https://www.bahamas.gov.bs,85.0,1.21,2416.55,1,left,North America,TRUE,Christianity
+Bahrain,BH,BHR,.bh,Bahraini Dinar,High Income,1553886,2044.6,760,44382,1.2,33.3,Arabic,https://www.bahrain.bh,98.64,0.0,31338.18,973,right,Asia,TRUE,Islam
+Bangladesh,BD,BGD,.bd,Bangladeshi Taka,Lower Middle Income,167184465,1126.1,148460,432677,4.37,29.2,Bengali,http://www.bangladesh.gov.bd,15.0,34.75,73189.65,880,left,Asia,TRUE,Islam
+Barbados,BB,BRB,.bb,Barbadian Dollar,High Income,303431,705.7,430,5699,9.72,41,English,http://www.gov.bb,81.76,2.79,1272.45,1,left,North America,TRUE,Christianity
+Belarus,BY,BLR,.by,Belarusian Ruble,Upper Middle Income,9383853,45.2,207600,72873,4.76,41.7,Belarusian,https://www.belarus.by,79.13,6.77,63497.77,375,right,Europe,TRUE,Christianity
+Belgium,BE,BEL,.be,Euro,High Income,11913633,390.3,30528,582643,5.95,41.9,Dutch,https://www.belgium.be,88.66,9.2,93350.82,32,right,Europe,TRUE,Christianity
+Belize,BZ,BLZ,.bz,Belize Dollar,Upper Middle Income,419137,18.3,22966,2830,6.6,26.4,English,http://www.belize.gov.bz,47.08,35.02,495.05,501,right,North America,TRUE,Christianity
+Benin,BJ,BEN,.bj,West African Cfa Franc,Low Income,14219908,126.3,112622,17396,2.65,17.1,French,https://www.gouv.bj,20.0,50.86,6318.24,229,right,Africa,TRUE,Christianity
+Bermuda,BM,BMU,.bm,Bermudian Dollar,High Income,72576,1344.0,54,7546,8.94,43.7,English,https://www.gov.bm,98.37,2.36,575.72,1,left,North America,FALSE,Christianity
+Bhutan,BT,BTN,.bt,Ngultrum,Lower Middle Income,876181,22.8,38394,2898,2.45,30.2,Dzongkha,http://www.bhutan.gov.bt,48.11,86.9,1001.09,975,left,Asia,TRUE,Buddhism
+Bolivia,BO,BOL,.bo,Boliviano,Lower Middle Income,12186079,11.1,1098581,44008,3.52,26.2,Spanish,https://www.mingobierno.gob.bo,44.29,17.54,20410.52,591,right,South America,TRUE,Christianity
+Bosnia and Herzegovina,BA,BIH,.ba,Convertible Mark,Upper Middle Income,3807764,74.4,51197,24473,15.69,44.4,Bosnian,http://www.fbihvlada.gov.ba,70.12,40.75,22233.02,387,right,Europe,TRUE,Islam
+Botswana,BW,BWA,.bw,Botswana Pula,Upper Middle Income,2417596,4.2,581730,20352,17.86,26.8,English,https://gov.bw,47.0,28.88,7033.31,267,left,Africa,TRUE,Christianity
+Brazil,BR,BRA,.br,Brazilian Real,Upper Middle Income,218689757,25.7,8515770,1920095,11.93,34.7,Portuguese,https://www.gov.br,70.43,43.79,529808.16,55,right,South America,TRUE,Christianity
+British Virgin Islands,VG,VGB,.vg,United States Dollar,High Income,39369,260.7,151,,2.9,38.2,English,http://www.bvi.gov.vg,77.7,1.23,179.68,1,left,North America,FALSE,Christianity
+Bulgaria,BG,BGR,.bg,Bulgarian Lev,Upper Middle Income,6827736,61.6,110879,90213,5.21,44.7,Bulgarian,http://www.government.bg,64.78,17.65,42416.19,359,right,Europe,TRUE,Christianity
+Burkina Faso,BF,BFA,.bf,West African Cfa Franc,Low Income,22489126,82.0,274200,19176,6.48,18.5,French,https://www.gouvernement.gov.bf/accueil,16.0,74.17,2849.26,226,right,Africa,TRUE,Islam
+Burundi,BI,BDI,.bi,Burundian Franc,Low Income,13162952,473.0,27830,4032,1.57,18.2,Kirundi,https://www.presidence.gov.bi,2.66,95.68,440.04,257,right,Africa,TRUE,Christianity
+Cabo Verde,CV,CPV,.cv,Cape Verdean Escudo,Lower Middle Income,603901,149.7,4033,2314,12.17,28.3,Portuguese,http://www.governo.cv,57.16,26.58,491.38,,right,Africa,TRUE,Christianity
+Cambodia,KH,KHM,.kh,Riel,Lower Middle Income,16891245,93.3,181035,29504,0.72,27.6,Khmer,https://www.ccc.gov.kh,40.0,64.92,6684.94,855,right,Asia,TRUE,Buddhism
+Cameroon,CM,CMR,.cm,Central African Cfa Franc,Lower Middle Income,30135732,63.4,475440,44341,3.53,18.8,English,https://www.prc.cm/fr,23.2,76.54,7003.97,237,right,Africa,TRUE,Christianity
+Canada,CA,CAN,.ca,Canadian Dollar,High Income,38516736,3.9,9984670,2137939,5.66,42.4,English,https://www.canada.ca,91.0,22.03,537193.5,1,right,North America,TRUE,Christianity
+Cayman Islands,KY,CYM,.ky,Cayman Islands Dollar,High Income,65483,248.0,264,6281,4.24,41,English,https://www.gov.ky,81.07,0.0,542.72,1,left,North America,FALSE,Christianity
+Central African Republic,CF,CAF,.cf,Central African Cfa Franc,Low Income,5552228,8.9,622984,2395,5.6,20.2,Sango,,4.34,76.57,300.69,420,right,Africa,TRUE,Christianity
+Chad,TD,TCD,.td,Central African Cfa Franc,Low Income,18523165,14.4,1284000,16799,5.9,16.5,Arabic,,6.5,89.36,729.73,235,right,Africa,TRUE,Islam
+Chile,CL,CHL,.cl,Chilean Peso,High Income,18549457,24.5,756102,300686,7.23,36.6,Spanish,https://www.thisischile.cl/?lang=en,82.33,24.88,82562.51,56,right,South America,TRUE,Christianity
+China,CN,CHN,.cn,Chinese Yuan,Upper Middle Income,1413142846,147.2,9596960,17963170,3.8,39.8,Chinese,https://www.gov.cn,54.3,12.41,0,86,right,Asia,TRUE,No Religion
+Colombia,CO,COL,.co,Colombian Peso,Upper Middle Income,49336454,43.3,1138910,343939,9.11,32.4,Spanish,https://www.gov.co,64.13,23.56,84091.64,57,right,South America,TRUE,Christianity
+Comoros,KM,COM,.km,Comorian Franc,Lower Middle Income,888378,397.5,2235,1246,8.14,22.3,Arabic,https://beit-salam.km,8.48,45.33,154.01,269,right,Africa,TRUE,Islam
+Costa Rica,CR,CRI,.cr,Costa Rican Colon,Upper Middle Income,5256612,102.9,51100,68380,11.49,35,Spanish,https://www.presidencia.go.cr,74.09,38.73,7759.37,506,right,North America,TRUE,Christianity
+Cote d'Ivoire,CI,CIV,.ci,West African Cfa Franc,Lower Middle Income,29344847,91.0,322463,70018,3.27,21,French,https://www.gouv.ci,46.82,64.53,11045.0,225,right,Africa,TRUE,Islam
+Croatia,HR,HRV,.hr,Euro,High Income,4169239,73.7,56594,71552,8.43,44.8,Croatian,https://www.vlada.hr,75.29,33.13,16842.53,385,right,Europe,TRUE,Christianity
+Cuba,CU,CUB,.cu,Cuban Peso,Upper Middle Income,10985974,99.1,110860,147193,2.4,42.3,Spanish,http://www.cuba.cu,57.15,19.28,34836.5,53,right,North America,TRUE,Christianity
+Cyprus,CY,CYP,.cy,Euro,High Income,1308120,141.4,9251,29210,8.37,39.1,Greek,http://www.cyprus.gov.cy,84.43,9.94,6061.55,90,left,Asia,TRUE,Christianity
+Czech Republic,CZ,CZE,.cz,Czech Koruna,High Income,10706242,135.8,78867,290527,2.24,43.9,Czech,https://www.czechia.eu,80.69,14.83,96475.1,,right,Europe,TRUE,No Religion
+Democratic Republic of the Congo,CD,COD,.cd,Congolese Franc,Low Income,111859928,47.7,2344858,62551,4.49,16.8,French,https://www.primature.gouv.cd,8.62,95.82,4671.76,243,right,Africa,TRUE,Christianity
+Denmark,DK,DNK,.dk,Danish Krone,High Income,5946984,138.0,43094,400167,4.97,42.2,Danish,https://denmark.dk,97.32,33.17,33498.05,45,right,Europe,TRUE,No Religion
+Djibouti,DJ,DJI,.dj,Djiboutian Franc,Lower Middle Income,976143,42.1,23200,4003,5.8,26,Arabic,https://www.presidence.dj,55.68,15.38,722.4,253,right,Africa,TRUE,Islam
+Dominica,DM,DMA,.dm,Eastern Caribbean Dollar,Upper Middle Income,74656,99.4,751,612,10.96,36.5,English,http://www.dominica.gov.dm,69.62,7.83,135.68,1,left,North America,TRUE,Christianity
+Dominican Republic,DO,DOM,.do,Dominican Peso,Upper Middle Income,10790744,221.7,48670,113537,5.86,28.9,Spanish,https://www.dominicanrepublic.com,74.82,16.48,21539.96,1,right,North America,TRUE,Christianity
+Ecuador,EC,ECU,.ec,United States Dollar,Upper Middle Income,17483326,61.7,283561,115049,3.81,27.7,Spanish,https://www.gob.ec,57.27,13.82,43919.66,593,right,South America,TRUE,Christianity
+Egypt,EG,EGY,.eg,Egyptian Pound,Lower Middle Income,109546720,109.4,1001450,409306,11.74,24.1,Arabic,https://www.sis.gov.eg,46.92,5.71,201894.02,20,right,Africa,TRUE,Islam
+El Salvador,SV,SLV,.sv,United States Dollar,Lower Middle Income,6602370,313.8,21041,32488,4.01,29.2,Spanish,https://elsalvador.travel/en,33.82,24.4,6285.24,503,right,North America,TRUE,Christianity
+Equatorial Guinea,GQ,GNQ,.gq,Central African Cfa Franc,Upper Middle Income,1737695,61.9,28051,11767,8.1,21.9,Spanish,https://www.guineaecuatorialpress.com,26.24,7.82,5346.49,240,right,Africa,TRUE,Christianity
+Eritrea,ER,ERI,.er,Nakfa,Low Income,6274796,53.4,117600,2383,5.1,21,Tigrinya,http://www.shabait.com/index.php,1.31,79.77,696.73,291,right,Africa,TRUE,Islam
+Estonia,EE,EST,.ee,Euro,High Income,1202762,26.6,45228,38049,5.37,44.7,Estonian,https://valitsus.ee,89.36,27.48,19519.44,372,right,Europe,TRUE,No Religion
+Eswatini,SZ,SWZ,.sz,Lilangeni,Lower Middle Income,1130043,65.1,17364,4326,22.72,24.4,English,http://www.gov.sz,47.0,66.1,1202.78,268,left,Africa,TRUE,Christianity
+Ethiopia,ET,ETH,.et,Bir,Low Income,116462712,105.5,1104300,118971,2.25,20.2,Amharic,https://www.pmo.gov.et,18.62,92.16,11598.72,251,right,Africa,TRUE,Christianity
+Faroe Islands,FO,FRO,.fo,Faroese Krona,High Income,52600,37.8,1393,,3.7,36.8,Faroese,https://www.government.fo,97.58,7.51,597.72,298,right,Europe,FALSE,Christianity
+Fiji,FJ,FJI,.fj,Fijian Dollar,upper Middle Income,947760,51.9,18274,4979,4.32,31.2,English,https://www.fiji.gov.fj,49.97,31.26,1169.77,679,left,Oceania,TRUE,Christianity
+Finland,FI,FIN,.fi,Euro,High Income,5614571,16.6,338145,282511,7.36,43.2,Finnish,https://finland.fi,88.89,43.24,47300.63,358,right,Europe,TRUE,Christianity
+France,FR,FRA,.fr,Euro,High Income,68521974,106.4,643801,2775316,9.06,42.4,French,https://www.service-public.fr,82.04,13.5,303275.57,33,right,Europe,TRUE,Christianity
+French Polynesia,PF,PYF,.pf,Cfp Franc,High Income,301488,72.4,4167,5814,11.74,34.8,French,https://www.polynesie-francaise.pref.gouv.fr,72.7,9.83,803.07,689,right,Oceania,FALSE,Christianity
+Gabon,GA,GAB,.ga,Central African Cfa Franc,Upper Middle Income,2397368,9.0,267667,20132,20.39,21.8,French,https://gouvernement.ga,62.0,82.01,5192.47,241,right,Africa,TRUE,Christianity
+"Gambia, The",GM,GMB,.gm,Dalasi,Low Income,2468569,218.5,11300,2231,9.42,19.9,English,https://gambia.gov.gm,19.84,51.51,513.38,220,right,Africa,TRUE,Islam
+Georgia,GE,GEO,.ge,Georgian Lari,Upper Middle Income,4927228,70.7,69700,24605,12.67,38,Georgian,https://www.gov.ge,62.72,28.66,8987.82,995,right,Asia,TRUE,Christianity
+Germany,DE,DEU,.de,Euro,High Income,84220184,235.9,357022,4076923,3.38,46.7,German,https://www.deutschland.de,89.74,14.21,719883.44,49,right,Europe,TRUE,Christianity
+Ghana,GH,GHA,.gh,Ghana Cedi,Lower Middle Income,33846114,141.9,238533,73766,4.22,21.3,English,https://www.ghana.gov.gh,39.0,41.41,14466.32,233,right,Africa,TRUE,Christianity
+Gibraltar,GI,GIB,.gi,Gibraltar Pound,High Income,29629,4232.7,7,,1.0,36.6,English,http://www.gibraltar.gov.gi,94.44,0.0,528.05,350,right,Europe,FALSE,Christianity
+Greece,GR,GRC,.gr,Euro,High Income,10497595,79.6,131957,217285,19.29,46.2,Greek,https://www.government.gov.gr,72.95,17.17,67318.79,30,right,Europe,TRUE,Christianity
+Greenland,GL,GRL,.gl,Danish Krone,High Income,57777,0.0,2166086,2926,9.1,35,Greenlandic,https://naalakkersuisut.gl,69.48,15.53,506.05,299,right,North America,FALSE,Christianity
+Grenada,GD,GRD,.gd,Eastern Caribbean Dollar,Upper Middle Income,114299,332.3,344,1192,22.9,35,English,https://www.gov.gd,59.07,10.92,242.02,1,left,North America,TRUE,Christianity
+Guam,GU,GUM,.gu,United States Dollar,High Income,169330,311.3,544,,5.4,30.1,English,http://www.guam.gov,80.51,0.0,2214.0,1,right,Oceania,FALSE,Christianity
+Guatemala,GT,GTM,.gt,Quetzal,Upper Middle Income,17980803,165.1,108889,95003,2.46,24.4,Spanish,https://www.guatemala.gob.gt,65.0,63.65,18327.67,502,right,North America,TRUE,Christianity
+Guinea,GN,GIN,.gn,Guinean Franc,Low Income,13607249,55.3,245857,20846,4.55,19.3,French,http://www.presidence.gov.gn,18.0,76.27,2449.56,224,right,Africa,TRUE,Islam
+Guinea-Bissau,GW,GNB,.gw,West African Cfa Franc,Low Income,2078820,57.5,36125,1574,6.0,18.3,Portuguese,https://www.gov.gw,3.93,86.85,271.36,245,right,Africa,TRUE,Islam
+Guyana,GY,GUY,.gy,Guyanese Dollar,Upper Middle Income,791739,3.7,214969,14718,14.02,27.9,English,https://parliament.gov.gy,37.33,25.26,2009.52,592,left,South America,TRUE,Christianity
+Haiti,HT,HTI,.ht,Gourde,Low Income,11470261,413.3,27750,18751,14.1,24.7,French,http://primature.gouv.ht,32.47,76.07,2860.26,509,right,North America,TRUE,Christianity
+Honduras,HN,HND,.hn,Honduran Lempira,Lower Middle Income,9571352,85.4,112090,31717,5.65,25.3,Spanish,https://www.honduras.travel/en,31.7,51.54,9471.86,504,right,North America,TRUE,Christianity
+Hong Kong,HK,HKG,.hk,Hong Kong Dollar,High Income,7288167,6577.8,1108,359838,3.09,46.8,Chinese,http://www.gov.hk,90.51,0.85,46222.54,852,left,Asia,FALSE,No Religion
+Hungary,HU,HUN,.hu,Hungarian Forint,High Income,9670009,103.9,93028,177337,3.71,44.5,Hungarian,https://www.kormany.hu,76.07,15.56,42086.16,36,right,Europe,TRUE,Christianity
+Iceland,IS,ISL,.is,Icelandic Krona,High Income,360872,3.5,103000,28064,2.7,37.8,Icelandic,http://www.iceland.is,99.01,77.03,1983.85,354,right,Europe,TRUE,Christianity
+India,IN,IND,.in,Indian Rupee,Lower Middle Income,1399179585,425.6,3287263,3465541,5.33,29.5,Hindi,http://india.gov.in,34.45,36.02,2238377.14,91,left,Asia,TRUE,Hinduism
+Indonesia,ID,IDN,.id,Rupiah,Lower Middle Income,279476346,146.7,1904569,1319100,4.4,31.2,Indonesian,https://indonesia.go.id,39.9,36.88,464176.19,62,left,Asia,TRUE,Islam
+Iran,IR,IRN,.ir,Iranian Rial,Upper Middle Income,87590873,53.1,1648195,398047,12.06,33.3,Persian,https://president.ir/en,70.0,0.91,649480.71,98,right,Asia,TRUE,Islam
+Iraq,IQ,IRQ,.iq,Iraqi Dinar,Upper Middle Income,41266109,94.1,438317,264182,13.02,22.1,Arabic,https://gds.gov.iq,75.0,0.8,168443.65,964,right,Asia,TRUE,Islam
+Ireland,IE,IRL,.ie,Euro,High Income,5323991,75.8,70273,532415,5.74,39.8,English,http://www.gov.ie,84.52,9.08,34066.43,44,left,Europe,TRUE,Christianity
+Isle of Man,IM,IMN,.im,Manx Pound,High Income,91840,160.6,572,,2.67,44.8,Manx,http://www.gov.im,-1.0,4.21,-1.0,44,left,Europe,FALSE,Christianity
+Israel,IL,ISR,.il,New Shekel,High Income,9043387,412.2,21937,525002,4.0,30.1,Hebrew,https://www.gov.il,83.73,3.71,64601.54,972,right,Asia,TRUE,Judaism
+Italy,IT,ITA,.it,Euro,High Income,61021855,202.5,301340,2046952,10.61,48.1,Italian,https://www.italia.it,74.39,16.52,320411.46,39,right,Europe,TRUE,Christianity
+Jamaica,JM,JAM,.jm,Jamaican Dollar,Upper Middle Income,2820982,256.7,10991,17097,7.72,30.5,English,https://www.gov.jm,55.07,16.77,7422.01,1,left,North America,TRUE,Christianity
+Japan,JP,JPN,.jp,Japanese Yen,High Income,123719238,327.4,377915,4232173,2.4,49.5,Japanese,https://www.japan.go.jp,91.28,6.3,1214048.36,81,left,Asia,TRUE,No Religion
+Jordan,JO,JOR,.jo,Jordanian Dinar,Upper Middle Income,11086716,124.1,89342,47452,15.27,24.6,Arabic,https://psd.gov.jo/en-us,66.79,3.23,26450.07,962,right,Asia,TRUE,Islam
+Kazakhstan,KZ,KAZ,.kz,Kazakhstani Tenge,Upper Middle Income,19543464,7.2,2724900,225496,4.9,31.7,Kazakh,https://www.gov.kz,78.9,1.56,248314.57,7,right,Asia,TRUE,Islam
+Kenya,KE,KEN,.ke,Kenyan Shilling,Lower Middle Income,57052004,98.3,580367,113419,2.76,20.9,English,http://www.president.go.ke,17.83,72.66,14286.63,254,left,Africa,TRUE,Christianity
+Kiribati,KI,KIR,.ki,Australian Dollar,Lower Middle Income,115372,142.3,811,223,9.33,26.9,English,https://www.kiribati.gov.ki,14.58,4.25,62.34,686,left,Oceania,TRUE,Christianity
+Kuwait,KW,KWT,.kw,Kuwaiti Dinar,High Income,3103580,174.2,17818,175363,2.16,30.1,Arabic,https://www.e.gov.kw,99.6,0.0,95408.01,965,right,Asia,TRUE,Islam
+Kyrgystan,KG,KGZ,.kg,Kyrgyz Som,Lower Middle Income,6122781,30.6,199951,12560,4.54,28.1,Kyrgyz,https://www.gov.kg/ky,38.0,23.31,9607.54,996,right,Asia,TRUE,Islam
+Laos,LA,LAO,.la,Lao Kip,Lower Middle Income,7852377,33.2,236800,15362,9.41,25,Lao,https://www.tourismlaos.org,25.51,59.32,1954.51,856,right,Asia,TRUE,Buddhism
+Latvia,LV,LVA,.lv,Euro,High Income,1821750,28.2,64589,40876,7.41,45.2,Latvian,https://www.mk.gov.lv,83.58,38.1,6974.63,371,right,Europe,TRUE,Christianity
+Lebanon,LB,LBN,.lb,Lebanese Pound,Upper Middle Income,5331203,512.6,10400,39303,6.35,35.8,Arabic,https://www.ministryinfo.gov.lb/en,78.18,3.65,24070.19,961,right,Asia,TRUE,Islam
+Lesotho,LS,LSO,.ls,Rand,Lower Middle Income,2210646,72.8,30355,2287,24.58,23.7,English,https://www.gov.ls,29.0,52.14,2467.89,266,left,Africa,TRUE,Christianity
+Liberia,LR,LBR,.lr,Liberian Dollar,Low Income,5506280,49.4,111369,3265,3.08,19.7,English,https://www.mofa.gov.lr,7.98,83.85,935.09,231,right,Africa,TRUE,Christianity
+Libya,LY,LBY,.ly,Libyan Dinar,Upper Middle Income,7252573,4.1,1759540,40537,19.03,26.1,Arabic,https://ejraat.gov.ly/?l=en,21.76,1.97,56996.18,218,right,Africa,TRUE,Islam
+Liechtenstein,LI,LIE,.li,Swiss Franc,High Income,39993,250.0,160,7757,2.01,44.1,German,https://www.liechtenstein.li,98.1,63.13,44.0,423,right,Europe,TRUE,Christianity
+Lithuania,LT,LTU,.lt,Euro,High Income,2655755,40.7,65300,70878,6.15,45,Lithuanian,https://www.lietuva.lt/en,79.72,28.96,12838.17,370,right,Europe,TRUE,Christianity
+Luxembourg,LU,LUX,.lu,Euro,High Income,660924,255.6,2586,81530,5.59,39.8,Luxembourgish,https://luxembourg.public.lu,97.06,9.03,9658.88,352,right,Europe,TRUE,Christianity
+Macau,MO,MAC,.mo,Hong Kong Dollar,High Income,639971,22856.1,28,24042,2.0,42,Chinese,https://www.gov.mo,83.79,7.05,1283.45,853,left,Asia,FALSE,Buddhism
+Madagascar,MG,MDG,.mg,Ariary,Low income,28812195,49.1,587041,14954,1.79,21,Malagasy,https://www.presidence.gov.mg,9.8,70.17,3076.61,261,right,Africa,TRUE,Christianity
+Malawi,MW,MWI,.mw,Malawian Kwacha,Low Income,21279597,179.6,118484,12558,28.67,20,English,http://www.malawi.gov.mw,13.78,83.65,1276.12,265,left,Africa,TRUE,Christianity
+Malaysia,MY,MYS,.my,Malaysian Ringgit,Upper Middle Income,34219975,103.7,329847,406305,3.3,31.4,Malay,https://www.malaysia.gov.my,81.2,5.19,242821.41,60,left,Asia,TRUE,Islam
+Maldives,MV,MDV,.mv,Maldivian Rufiyaa,Upper Middle Income,521021,1748.4,298,6170,6.12,31.3,Divehi,https://visitmaldives.com,63.19,1.01,1334.79,960,left,Seven seas (open ocean),TRUE,Islam
+Mali,ML,MLI,.ml,West African Cfa Franc,Low Income,21359722,17.2,1240192,18827,1.62,16.3,French,http://www.primature.gov.ml,13.0,61.53,1411.8,223,right,Africa,TRUE,Islam
+Malta,MT,MLT,.mt,Euro,High Income,467138,1478.3,316,18100,3.66,43.2,Maltese,http://www.gov.mt,81.66,5.36,2346.88,356,left,Europe,TRUE,Christianity
+Marshall Islands,MH,MHL,.mh,United States Dollar,Upper Middle Income,80966,447.3,181,279,4.74,25.1,English,https://rmiparliament.org/cms,38.7,11.16,102.68,692,right,Oceania,TRUE,Christianity
+Mauritania,MR,MRT,.mr,Mauritanian Ouguiya,Lower Middle Income,4244878,4.1,1030700,10997,10.34,21.9,Arabic,,20.8,32.16,2709.91,222,right,Africa,TRUE,Islam
+Mauritius,MU,MUS,.mu,Mauritian Rupee,Upper Middle Income,1309448,641.9,2040,12898,6.43,39.3,English,http://www.govmu.org,58.6,11.54,4228.05,230,left,Seven seas (open ocean),TRUE,Hinduism
+Mexico,MX,MEX,.mx,Mexican Peso,Upper Middle Income,129875529,66.1,1964375,1463323,3.48,30.6,Spanish,https://www.gob.mx,65.77,9.22,480270.66,52,right,North America,TRUE,Christianity
+Micronesia,FM,FSM,.fm,United States Dollar,Lower Middle Income,100319,142.9,702,427,8.86,27.8,English,https://gov.fm,35.3,1.2,150.35,691,right,Oceania,TRUE,Christianity
+Moldova,MD,MDA,.md,Moldovan Leu,Lower Middle Income,3250532,96.0,33851,14510,2.98,39.4,Romanian,http://www.moldova.md,76.12,14.27,4932.12,373,right,Europe,TRUE,Christianity
+Monaco,MC,MCO,.mc,Euro,High Income,31597,15798.5,2,8772,6.33,56.2,French,https://www.gouv.mc|https://www.mairie.mc,97.05,-1.0,-1.0,377,right,Europe,TRUE,Christianity
+Mongolia,MN,MNG,.mn,Tugrik,Lower Middle Income,3255468,2.1,1564116,17146,5.38,31.2,Mongolian,https://www.gov.mn/en,47.16,3.43,20839.56,976,right,Asia,TRUE,Buddhism
+Montenegro,ME,MNE,.me,Euro,Upper Middle Income,602445,43.6,13812,6229,15.17,40.7,Montenegrin,https://www.gov.me,71.52,43.0,2211.2,382,right,Europe,TRUE,Christianity
+Morocco,MA,MAR,.ma,Moroccan Dirham,Lower Middle Income,37067420,51.7,716550,130912,9.3,30.2,Arabic,http://www.maroc.ma/en,64.8,11.32,59863.78,212,right,Africa,TRUE,Islam
+Mozambique,MZ,MOZ,.mz,Mozambican Metical,Low Income,32513805,40.7,799380,18406,3.43,17.2,Portuguese,http://www.portaldogoverno.gov.mz,10.0,86.4,8426.77,258,left,Africa,TRUE,Christianity
+Myanmar,MM,MMR,.mm,Kyat,Lower Middle Income,57970293,85.7,676578,65211,0.87,30.4,Burmese,https://www.myanmar.gov.mm,30.68,61.53,21631.63,,right,Asia,TRUE,Buddhism
+Namibia,NA,NAM,.na,"Namibian Dollar ",Upper Middle Income,2777232,3.4,824292,12607,19.88,22.5,English,https://gov.na,51.0,26.47,3755.01,,left,Africa,TRUE,
+Nauru,NR,NRU,.nr,Australian Dollar,Upper Middle Income,9852,469.1,21,147,13.28,27.5,Nauruan,https://www.nauru.gov.nr,57.0,0.08,47.67,674,left,Oceania,TRUE,Christianity
+Nepal,NP,NPL,.np,Nepalese Rupee,Low Income,30899443,209.9,147181,39406,11.36,27.1,Nepali,https://nepal.gov.np,34.0,85.26,8030.73,977,left,Asia,TRUE,Hinduism
+Netherlands,NL,NLD,.nl,Euro,High Income,17463930,420.4,41543,1572,3.83,42.2,Dutch,https://www.government.nl,94.71,5.89,167303.21,31,right,Europe,TRUE,Christianity
+New Caledonia,NC,NCL,.nc,Cfp Franc,High Income,300682,16.2,18575,9623,14.59,33.9,French,https://gouv.nc,82.01,4.76,4290.39,687,right,Oceania,FALSE,Christianity
+New Zealand,NZ,NZL,.nz,New Zealand Dollar,High Income,5109702,19.0,268838,245845,4.3,37.7,English,https://www.govt.nz,90.81,30.79,34664.15,64,left,Oceania,TRUE,Christianity
+Nicaragua,NI,NIC,.ni,Nicaraguan Cordoba,Lower Middle Income,6359689,48.8,130370,15671,4.52,28.5,Spanish,https://www.visitnicaragua.us,27.86,48.2,4862.44,505,right,North America,TRUE,Christianity
+Niger,NE,NER,.ne,West African Cfa Franc,Low Income,25396840,20.0,1267000,,7.77,15.1,French,http://www.presidence.ne,5.25,78.94,2126.86,227,right,Africa,TRUE,Islam
+Nigeria,NG,NGA,.ng,Naira,Lower Middle Income,230842743,249.9,923768,15414,8.39,19.2,English,https://nigeria.gov.ng,42.0,86.64,96280.75,234,right,Africa,TRUE,Christianity
+North Korea,KP,PRK,.kp,North Korean Won,Low Income,26072217,216.3,120538,15176,4.7,35.6,Korean,,-1.0,23.12,40527.68,,right,Asia,TRUE,No Religion
+North Macedonia,MK,MKD,.mk,North Macedonian Denar,Upper Middle Income,2133410,83.0,25713,13711,20.74,40.1,Macedonian,https://vlada.mk,79.17,24.22,7510.02,389,right,Europe,TRUE,Christianity
+Northern Mariana Islands,MP,MNP,.mp,United States Dollar,High Income,51295,110.5,464,,11.17,32.3,English,http://gov.mp,-1.0,0.0,-1.0,1,right,Oceania,FALSE,Christianity
+Norway,NO,NOR,.no,Norwegian Krone,High Income,5597924,17.3,323802,579422,3.8,40.6,Norwegian,http://www.norway.no,96.49,57.77,47627.0,47,right,Europe,TRUE,No Religion
+Oman,OM,OMN,.om,Omani Rial,High Income,3833465,12.4,309500,114666,1.8,27.1,Arabic,https://www.oman.om,80.19,0.0,61169.23,968,right,Asia,TRUE,Islam
+Pakistan,PK,PAK,.pk,Pakistani Rupee,Lower Middle Income,247653551,311.1,796095,326796,4.08,22.7,Urdu,http://www.pakistan.gov.pk,15.51,46.48,166298.45,92,left,Asia,TRUE,Islam
+Palau,PW,PLW,.pw,United States Dollar,High Income,21779,47.4,459,225,1.36,35,English,https://www.palaugov.pw,-1.0,0.0,260.36,680,right,Oceania,TRUE,Christianity
+Panama,PA,PAN,.pa,United States Dollar,High Income,4404108,58.4,75420,76522,3.89,31.2,Spanish,https://visitpanama.com/?lang=en,57.87,21.23,8800.8,507,right,North America,TRUE,Christianity
+Papua New Guinea,PG,PNG,.pg,Kina,Lower Middle Income,9819350,21.2,462840,31609,2.62,21.6,English,https://papuanewguinea.travel,11.21,52.5,6318.24,675,left,Oceania,TRUE,Christianity
+Paraguay,PY,PRY,.py,Paraguayan Guaranã­,Upper Middle Income,7439863,18.3,406752,41722,6.22,31.3,Spanish,https://www.paraguay.gov.py,64.99,61.68,5702.19,595,right,South America,TRUE,Christianity
+Peru,PE,PER,.pe,Nuevo Sol,Upper Middle Income,32440172,25.2,1285216,242631,6.43,30.1,Spanish,https://www.gob.pe,52.54,25.5,61744.95,51,right,South America,TRUE,Christianity
+Philippines,PH,PHL,.ph,Philippine Peso,Lower Middle Income,116434200,388.1,300000,404284,2.34,25.4,Filipino,https://www.gov.ph,60.05,27.45,105653.6,63,right,Asia,TRUE,Christianity
+Poland,PL,POL,.pl,Polish Zloty,High Income,37991766,121.5,312685,688125,3.85,42.4,Polish,https://www.gov.pl,77.54,11.91,285739.97,48,right,Europe,TRUE,Christianity
+Portugal,PT,PRT,.pt,Euro,High Income,10223150,111.0,92090,254849,6.99,46,Portuguese,https://www.portugal.gov.pt,74.66,27.16,45052.76,351,right,Europe,TRUE,Christianity
+Puerto Rico,PR,PRI,.pr,United States Dollar,High Income,3057311,335.8,9104,113434,8.27,45.6,Spanish,https://pr.gov,70.6,1.84,19850.0,1,right,North America,FALSE,Christianity
+Qatar,QA,QAT,.qa,Qatari Riyal,High Income,2532104,218.5,11586,237101,0.11,34.2,Arabic,https://www.diwan.gov.qa,99.65,0.0,107853.8,974,right,Asia,TRUE,Islam
+Republic of the Congo,CG,COG,.cg,Central African Cfa Franc,Lower Middle Income,5677493,16.6,342000,15344,10.0,20.5,French,https://gouvernement.cg,8.65,62.4,3094.95,,right,Africa,TRUE,Christianity
+Romania,RO,ROU,.ro,Romanian Leu,Upper Middle Income,18326327,76.9,238391,300690,4.19,45.1,Romanian,http://www.guv.ro,70.68,23.7,70003.03,40,right,Europe,TRUE,Christianity
+Russia,RU,RUS,.ru,Russian Ruble,Upper Middle Income,141698923,8.3,17098242,2240422,4.85,41.5,Russian,http://gov.ru,80.86,3.3,1705345.68,7,right,Europe,TRUE,Christianity
+Rwanda,RW,RWA,.rw,Rwandan Franc,Low Income,13400541,508.8,26338,13312,15.11,20.5,Kinyarwanda,https://www.gov.rw,21.77,86.66,839.74,250,right,Africa,TRUE,Christianity
+Samoa,WS,WSM,.ws,Samoan Tala,Upper Middle Income,207501,73.3,2831,857,14.47,26.9,Samoan,http://www.samoagovt.ws,33.61,34.32,198.02,685,left,Oceania,TRUE,Christianity
+San Marino,SM,SMR,.sm,Euro,High Income,34892,572.0,61,1780,6.45,45.9,Italian,https://www.gov.sm,60.18,0.0,-1.0,378,right,Europe,TRUE,Christianity
+Sao Tome and Principe,ST,STP,.st,Sã£O Tomã© And Prã­Ncipe Dobra,Lower Middle Income,220372,228.6,964,546,13.59,20.4,Portuguese,http://www.saotome.st,29.93,41.06,113.68,239,right,Africa,TRUE,Christianity
+Saudi Arabia,SA,SAU,.sa,Saudi Riyal,High Income,35939806,16.7,2149690,1108148,6.04,32,Arabic,http://www.saudi.gov.sa,93.31,0.01,601046.97,966,right,Asia,TRUE,Islam
+Senegal,SN,SEN,.sn,West African Cfa Franc,Lower Middle Income,18384660,93.5,196722,27775,6.76,19,French,https://www.sec.gouv.sn,46.0,42.71,8855.81,221,right,Africa,TRUE,Islam
+Serbia,RS,SRB,.rs,Serbian Dinar,Upper Middle Income,6693375,86.4,77474,9397,12.73,43.7,Serbian,https://www.srbija.gov.rs,73.36,21.17,37667.42,381,right,Europe,TRUE,Christianity
+Seychelles,SC,SYC,.sc,Seychellois Rupee,High Income,97617,214.5,455,1994,3.53,38.2,English,http://www.egov.sc,58.77,1.35,495.05,248,left,Seven seas (open ocean),TRUE,Christianity
+Sierra Leone,SL,SLE,.sl,Leone,Low Income,8908040,124.2,71740,3481,4.68,19.2,English,https://statehouse.gov.sl,9.0,77.66,1309.12,232,right,Africa,TRUE,Islam
+Singapore,SG,SGP,.sg,Singapore Dollar,High Income,5975383,8310.7,719,466788,4.2,38.9,English,https://www.gov.sg,88.17,0.71,56372.79,65,left,Asia,TRUE,Buddhism
+Sint Maarten,SX,SXM,.sx,Netherlands Antillean Guilder,High Income,45677,1343.4,34,,9.9,41.1,English,,-1.0,0.05,733.4,1,right,North America,FALSE,Christianity
+Slovakia,SK,SVK,.sk,Euro,High Income,5425319,110.6,49035,115304,6.54,42.5,Slovak,https://www.slovakia.com,80.66,13.41,30678.12,421,right,Europe,TRUE,Christianity
+Slovenia,SI,SVN,.si,Euro,High Income,2099790,103.6,20273,59981,5.11,45.9,Slovenian,https://www.gov.si,79.75,20.88,12812.5,386,right,Europe,TRUE,Christianity
+Solomon Islands,SB,SLB,.sb,Solomon Islands Dollar,Lower Middle Income,714766,24.7,28896,1597,0.69,24.8,English,https://solomons.gov.sb,11.92,63.31,201.69,677,left,Oceania,TRUE,Christianity
+Somalia,SO,SOM,.so,Somali Shilling,Low Income,12693796,19.9,637657,10420,5.9,19,Somali,https://web.mfa.gov.so,2.0,94.29,608.72,252,right,Africa,TRUE,Islam
+South Africa,ZA,ZAF,.za,Rand,Upper Middle Income,58048332,47.6,1219090,405270,28.47,30.1,Zulu,https://www.gov.za,56.17,17.15,489771.85,27,left,Africa,TRUE,Christianity
+South Korea,KR,KOR,.kr,South Korean Won,High Income,51966948,521.1,99720,1673916,3.82,45,Korean,http://www.korea.go.kr,96.02,2.71,587156.37,82,right,Asia,TRUE,No Religion
+South Sudan,SS,SSD,.ss,South Sudanese Pound,Low Income,12118379,18.8,644329,4616,12.15,18.7,Arabic,https://mofaic.gov.ss,7.98,39.07,1496.14,211,right,Africa,TRUE,Christianity
+Spain,ES,ESP,.es,Euro,High Income,47222613,93.4,505370,1415874,15.25,46.3,Spanish,https://administracion.gob.es,86.11,16.25,233976.6,34,right,Europe,TRUE,Christianity
+Sri Lanka,LK,LKA,.lk,Sri Lankan Rupee,Upper Middle Income,23326272,355.5,65610,76187,4.05,33.9,Sinhala,https://www.gov.lk/index.php,34.11,52.88,18393.67,94,left,Asia,TRUE,Buddhism
+Sudan,SD,SDN,.sd,Sudanese Pound,Lower Middle Income,49197555,26.4,1861484,36729,17.44,19.1,Arabic,http://www.sudan.gov.sd/index.php/en,30.87,61.6,15364.73,249,right,Africa,TRUE,Islam
+Suriname,SR,SUR,.sr,Surinamese Dollar,Upper Middle Income,639759,3.9,163820,3620,7.22,31.6,Dutch,https://gov.sr,48.95,24.91,1991.18,597,left,South America,TRUE,Christianity
+Sweden,SE,SWE,.se,Swedish Krona,High Income,10536338,23.4,450295,591188,6.35,41,Swedish,https://sweden.se,92.14,53.25,43420.95,46,right,Europe,TRUE,No Religion
+Switzerland,CH,CHE,.ch,Swiss Franc,High Income,8563760,207.5,41277,818426,4.71,44,German,https://www.admin.ch,89.69,25.29,35305.88,41,right,Europe,TRUE,Christianity
+Syria,SY,SYR,.sy,Syrian Pound,Low Income,22933531,122.4,187437,18595,8.61,23.9,Arabic,http://www.moi.gov.sy,34.25,0.52,30703.79,963,right,Asia,TRUE,Islam
+Tajikistan,TJ,TJK,.tj,Tajikistani Somoni,Low Income,9245937,64.2,144100,10492,6.9,22.7,Tajik,https://www.mfa.tj/en,21.96,44.66,5188.81,992,right,Asia,TRUE,Islam
+Tanzania,TZ,TZA,.tz,Tanzanian Shilling,Low Income,65642682,69.3,947300,2361,2.12,18.9,Swahili,https://www.tanzania.go.tz,25.0,85.71,11562.05,255,left,Africa,TRUE,Christianity
+Thailand,TH,THA,.th,Thai Baht,Upper Middle Income,69794997,136.0,513120,495340,0.77,41,Thai,https://www.thaigov.go.th,56.82,22.86,316212.74,66,left,Asia,TRUE,Buddhism
+Timor-Leste,TL,TLS,.tl,United States Dollar,Lower Middle Income,1476042,99.2,14874,3204,4.66,20.3,Portuguese,http://timor-leste.gov.tl/?lang=en,27.49,18.22,469.38,670,left,Asia,TRUE,Christianity
+Togo,TG,TGO,.tg,West African Cfa Franc,Low Income,8703961,153.3,56785,8087,3.74,20.5,French,https://www.republicoftogo.com,12.36,71.26,2621.91,228,right,Africa,TRUE,Christianity
+Tonga,TO,TON,.to,Tongan Paʻanga,Upper Middle Income,105221,140.9,747,488,3.07,25.4,English,http://www.mic.gov.to,41.25,1.88,121.01,676,left,Oceania,TRUE,Christianity
+Trinidad and Tobago,TT,TTO,.tt,Trinidad And Tobago Dollar,High Income,1407460,274.5,5128,30053,3.21,38,English,http://www.gov.tt,77.33,0.28,46273.87,1,left,North America,TRUE,Christianity
+Tunisia,TN,TUN,.tn,Tunisian Dinar,Lower Middle Income,11976182,73.2,163610,46181,15.46,34,Arabic,https://www.social.gov.tn/en,64.19,12.56,28829.95,216,right,Africa,TRUE,Islam
+Turkey,TR,TUR,.tr,Turkish Lira,Upper Middle Income,83593483,106.7,783562,907118,10.89,33.6,Turkish,https://www.turkiye.gov.tr,71.04,13.37,345981.45,90,right,Asia,TRUE,Islam
+Turkmenistan,TM,TKM,.tm,Turkmenistan New Manat,Upper Middle Income,5690818,11.7,488100,67009,4.0,30.7,Turkmen,http://www.turkmenistan.gov.tm,21.25,0.04,68422.55,993,right,Asia,TRUE,Islam
+Turks and Caicos Islands,TC,TCA,.tc,United States Dollar,High Income,59367,62.6,948,1138,8.3,35.9,English,https://www.gov.tc,-1.0,0.57,205.35,1,left,North America,FALSE,Christianity
+Tuvalu,TV,TUV,.tv,Tuvaluan Dollar,Upper Middle Income,11639,447.7,26,59,8.49,27.5,English,https://finance.gov.tv,49.32,-1.0,11.0,688,left,Oceania,TRUE,Christianity
+Uganda,UG,UGA,.ug,Ugandan Shilling,Low Income,47729952,198.0,241038,48243,9.44,16.1,English,http://www.statehouse.go.ug,23.71,89.06,5229.14,256,left,Africa,TRUE,Christianity
+Ukraine,UA,UKR,.ua,Hryvnia,Lower Middle Income,43306477,71.8,603550,160502,8.8,45.3,Ukrainian,https://ukraine.ua,62.55,4.14,227299.0,380,right,Europe,TRUE,Christianity
+United Arab Emirates,AE,ARE,.ae,United Arab Emirates Dirham,High Income,9973449,119.3,83600,507063,2.23,35.7,Arabic,https://u.ae,98.45,0.14,211369.55,971,right,Asia,TRUE,Islam
+United Kingdom,GB,GBR,.uk,British Pound,High Income,68138484,279.7,243610,3089072,4.0,40.6,English,https://www.gov.uk,94.9,8.71,419820.16,44,left,Europe,TRUE,Christianity
+United States,US,USA,.us,United States Dollar,High Income,339665118,34.5,9833517,25744100,3.9,38.5,English,https://www.usa.gov,87.27,8.72,5254279.29,1,right,North America,TRUE,Christianity
+Uruguay,UY,URY,.uy,Uruguayan Peso,High Income,3416264,19.4,176215,71171,8.34,36.2,Spanish,https://www.gub.uy,74.77,58.02,6747.28,598,right,South America,TRUE,Christianity
+Uzbekistan,UZ,UZB,.uz,Uzbekistani Som,Lower Middle Income,31360836,70.1,447400,80391,9.3,28.7,Uzbek,https://www.gov.uz/en,55.2,2.97,105213.56,998,right,Asia,TRUE,Islam
+Vanuatu,VU,VUT,.vu,Vanuatu Vatus,Lower Middle Income,313046,25.7,12189,985,1.85,24.2,Bislama,https://www.gov.vu,25.72,36.11,154.01,678,right,Oceania,TRUE,Christianity
+Venezuela,VE,VEN,.ve,Sovereign Bolivar,Upper Middle Income,30518260,33.5,912050,129313,6.6,30.8,Spanish,https://mppre.gob.ve,72.0,12.84,185220.17,58,right,South America,TRUE,Christianity
+Vietnam,VN,VNM,.vn,Vietnamese Dong,Lower Middle Income,104799174,316.4,331210,408802,2.0,32.7,Vietnamese,https://vietnam.gov.vn,70.35,35.0,166910.84,84,right,Asia,TRUE,No Religion
+Virgin Islands (U.S.),VI,VIR,.vi,United States Dollar,High Income,104917,54.9,1910,,7.0,42.7,English,http://www.vi.gov,64.38,3.88,2764.0,1,left,North America,FALSE,Christianity
+Yemen,YE,YEM,.ye,Yemeni Rial,Low Income,31565602,59.8,527968,11007,13.47,21.6,Arabic,http://www.yemen.gov.ye,26.72,2.28,22698.73,967,right,Asia,TRUE,Islam
+Zambia,ZM,ZMB,.zm,Zambian Kwacha,Lower Middle Income,20216029,26.9,752618,29136,11.63,18.2,English,http://www.statehouse.gov.zm,14.3,87.99,4503.08,260,left,Africa,TRUE,Christianity
+Zimbabwe,ZW,ZWE,.zw,Zimbabwean ZiG,Lower Middle Income,15418674,39.5,390757,26418,4.77,21,English,https://www.zim.gov.zw/index.php,27.06,81.8,12020.43,263,left,Africa,TRUE,Christianity
